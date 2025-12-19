@@ -177,7 +177,7 @@ This project is licensed under the MIT License.
 
 ## 👥 Authors
 
-- **Road2Tech** - [GitHub](https://github.com/road2tec)
+- **Punam Channe** - [GitHub](https://github.com/punamchanne)
 
 ---
 
