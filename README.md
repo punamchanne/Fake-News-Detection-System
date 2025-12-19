@@ -72,7 +72,7 @@ A full-stack web application that uses Machine Learning to detect fake news arti
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/road2tec/Fake-news-Detection-text-and-video.git
+git clone https://github.com/punamchanne/Fake-News-Detection-System.git
 cd New approcach
 ```
 
