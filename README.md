@@ -152,29 +152,6 @@ python train_new_model.py
 - Features: TF-IDF (5000 max features)
 - Algorithm: Logistic Regression
 
-## 🎨 Screenshots
-
-### Home Page
-Modern glassmorphism design with animated elements.
-
-### Prediction Result
-Shows REAL/FAKE classification with confidence percentage.
-
-### User Dashboard
-Track your prediction history over time.
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
 ## 👥 Authors
 
 - **Punam Channe** - [GitHub](https://github.com/punamchanne)
